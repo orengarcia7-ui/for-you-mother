@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>for my mother ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    background:linear-gradient(to bottom,#f6eee3,#ead9c7,#e6d3bf);
+    font-family:'Poppins',sans-serif;
+    color:#4b3b31;
+    position:relative;
+}
+
+/* vintage texture */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background-image:
+    radial-gradient(rgba(255,255,255,0.3) 1px, transparent 1px);
+    background-size:25px 25px;
+    opacity:0.35;
+    pointer-events:none;
+}
+
+/* glowing lights */
+
+.light{
+    position:fixed;
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.15);
+    filter:blur(80px);
+    z-index:0;
+}
+
+.light1{
+    top:-50px;
+    left:-50px;
+}
+
+.light2{
+    bottom:-80px;
+    right:-50px;
+}
+
+/* floating hearts */
+
+.hearts span{
+    position:fixed;
+    bottom:-50px;
+    color:rgba(255,255,255,0.5);
+    font-size:18px;
+    animation:floatUp linear infinite;
+    z-index:1;
+}
+
+@keyframes floatUp{
+
+    from{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+.container{
+    width:100%;
+    max-width:950px;
+    margin:auto;
+    padding:80px 20px;
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+/* intro animation */
+
+.intro{
+    animation:introFade 2s ease;
+}
+
+@keyframes introFade{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.title{
+    font-family:'Caveat',cursive;
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    opacity:0.7;
+    margin-bottom:50px;
+}
+
+/* polaroid */
+
+.polaroid{
+    width:420px;
+    max-width:95%;
+    background:white;
+    padding:18px 18px 75px;
+    margin:auto;
+    position:relative;
+    box-shadow:0 15px 35px rgba(0,0,0,0.18);
+    transform:rotate(-2deg);
+    transition:0.4s ease;
+    animation:float 4s ease-in-out infinite;
+    border-radius:4px;
+}
+
+.polaroid:hover{
+    transform:rotate(0deg) scale(1.02);
+}
+
+@keyframes float{
+
+    0%,100%{
+        transform:translateY(0px) rotate(-2deg);
+    }
+
+    50%{
+        transform:translateY(-10px) rotate(-1deg);
+    }
+}
+
+.polaroid img{
+    width:100%;
+    height:auto;
+    display:block;
+    object-fit:contain;
+    border-radius:2px;
+    filter:sepia(10%) contrast(95%) brightness(98%);
+}
+
+/* tape */
+
+.tape{
+    position:absolute;
+    width:90px;
+    height:28px;
+    background:rgba(255,255,255,0.5);
+    top:-14px;
+    backdrop-filter:blur(2px);
+}
+
+.tape.left{
+    left:-20px;
+    transform:rotate(-25deg);
+}
+
+.tape.right{
+    right:-20px;
+    transform:rotate(25deg);
+}
+
+.polaroid-text{
+    margin-top:18px;
+    font-family:'Caveat',cursive;
+    font-size:2rem;
+    color:#6d5242;
+}
+
+/* message */
+
+.message{
+    margin-top:70px;
+    background:rgba(255,255,255,0.45);
+    backdrop-filter:blur(4px);
+    padding:40px 30px;
+    border-radius:25px;
+    line-height:1.9;
+    text-align:left;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    animation:fadeUp 2s ease;
+}
+
+.message p{
+    margin-bottom:18px;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* music button */
+
+.music-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    border:none;
+    padding:14px 18px;
+    border-radius:50px;
+    background:#6d5242;
+    color:white;
+    cursor:pointer;
+    transition:0.3s ease;
+    z-index:99;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.music-btn:hover{
+    transform:scale(1.05);
+}
+
+/* mobile responsive */
+
+@media(max-width:600px){
+
+    .title{
+        font-size:2.7rem;
+        line-height:1;
+    }
+
+    .subtitle{
+        font-size:0.9rem;
+        margin-bottom:35px;
+    }
+
+    .polaroid{
+        width:92%;
+        padding:14px 14px 55px;
+    }
+
+    .polaroid img{
+        width:100%;
+        height:auto;
+        object-fit:contain;
+    }
+
+    .polaroid-text{
+        font-size:1.7rem;
+        margin-top:14px;
+    }
+
+    .message{
+        margin-top:45px;
+        padding:24px 20px;
+        font-size:0.92rem;
+        line-height:1.8;
+        border-radius:20px;
+    }
+
+    .music-btn{
+        padding:12px 16px;
+        font-size:0.85rem;
+        right:15px;
+        bottom:15px;
+    }
+
+    .tape{
+        width:70px;
+        height:22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="light light1"></div>
+<div class="light light2"></div>
+
+<div class="hearts">
+    <span style="left:10%; animation-duration:10s;">❤</span>
+    <span style="left:25%; animation-duration:13s;">✦</span>
+    <span style="left:40%; animation-duration:9s;">❤</span>
+    <span style="left:60%; animation-duration:12s;">✦</span>
+    <span style="left:75%; animation-duration:11s;">❤</span>
+    <span style="left:90%; animation-duration:14s;">✦</span>
+</div>
+
+<div class="container intro">
+
+    <h1 class="title">
+        happy mother’s day, ma ❤️
+    </h1>
+
+    <p class="subtitle">
+        a small message from your child
+    </p>
+
+    <div class="polaroid">
+
+        <div class="tape left"></div>
+        <div class="tape right"></div>
+
+        <!-- replace this with your image -->
+        <img src="your-photo.jpg" alt="mother photo">
+
+        <div class="polaroid-text">
+            forever grateful for you
+        </div>
+
+    </div>
+
+    <div class="message">
+
+        <p>
+            ma, we just want you to know that what we really want is love and care that comes from a genuine heart, not something with complaints or things being brought up later.
+        </p>
+
+        <p>
+            we also want you to remember that we are not different people to you. we are your children, and all we really want is to feel accepted, loved, and treated as family.
+        </p>
+
+        <p>
+            we are not asking for a perfect family. we just want peace, understanding, and genuine love without hurtful words.
+        </p>
+
+        <p>
+            no matter what happens, we are still your children, and you will always be our mother.
+        </p>
+
+        <p>
+            we love you so much, ma. ❤️
+        </p>
+
+    </div>
+
+</div>
+
+<button class="music-btn" onclick="toggleMusic()">
+    pause music
+</button>
+
+<!-- replace this with your music -->
+
+<audio id="bgMusic" autoplay loop>
+    <source src="your-music.mp3" type="audio/mp3">
+</audio>
+
+<script>
+
+const music = document.getElementById("bgMusic");
+const btn = document.querySelector(".music-btn");
+
+/* autoplay */
+
+window.addEventListener("load", async () => {
+
+    try{
+        await music.play();
+    }
+
+    catch(error){
+        console.log("autoplay blocked");
+    }
+
+});
+
+/* play pause button */
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play();
+        btn.innerText = "pause music";
+    }
+
+    else{
+
+        music.pause();
+        btn.innerText = "play music";
+    }
+}
+
+</script>
+
+</body>
+</html>
